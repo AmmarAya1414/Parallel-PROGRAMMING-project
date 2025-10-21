@@ -1,0 +1,8 @@
+UPCR: UPC thread 0 of 4 on ammar-vmware-virtual-platform (pshm node 0 of 1, process 0 of 4, pid=4995)
+UPCR: UPC thread 3 of 4 on ammar-vmware-virtual-platform (pshm node 0 of 1, process 3 of 4, pid=5015)
+UPCR: UPC thread 1 of 4 on ammar-vmware-virtual-platform (pshm node 0 of 1, process 1 of 4, pid=5013)
+UPCR: UPC thread 2 of 4 on ammar-vmware-virtual-platform (pshm node 0 of 1, process 2 of 4, pid=5014)
+Array Size: 1000, Execution Time: 0.000068 seconds
+Array Size: 10000, Execution Time: 0.000192 seconds
+Array Size: 100000, Execution Time: 0.005521 seconds
+Array Size: 1000000, Execution Time: 0.024566 seconds
